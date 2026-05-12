@@ -1,0 +1,30 @@
+# Compiled binaries and executables
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+bin/
+
+# Test artifacts
+*.test
+*.out
+coverage.txt
+profile.cov
+
+# Dependency directories
+# Generally, vendor/ is ignored unless you want to pin dependencies locally
+# vendor/
+
+# Go workspace files
+go.work
+go.work.sum
+
+# Environment files
+.env
+.env.*
+
+# Editor and IDE-specific files
+.idea/
+.vscode/
+*.swp
